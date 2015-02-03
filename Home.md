@@ -34,48 +34,34 @@ public class process_class_name : finalDocument
 ```
 Go to [Document types](https://github.com/CodeNoLv/xml_wiki/wiki#document-types) to see how "Process" class name is beeing created. Every "Process" class inherit finalDocument abstract class. Application will run every "Process" class method "run()" and give as method parameter list of FileInfo for every file which have to be processed.
 
-**Every process class template:**
+**Appending to final XML:**
 ```C#
-bill bill1 = new bill ();
+bill bill1 = new bill (); // New bill which will be appended under final document
 
+// Add main fields to bill
 bill1.addMainRow ("DocDate", "DocDate1");
 bill1.addMainRow ("DocNo", "DocNo2");
 bill1.addMainRow ("DocPartnerName", "DocPartnerName3");
 bill1.addMainRow ("DocTypeAbbreviation", "DocTypeAbbreviation4");
 bill1.addMainRow ("DocCurrency", "DocCurrency5");
 
-billInfo billInfo1 = new billInfo ();
+billInfo billInfo1 = new billInfo (); // New info element which will be appended under bill
+
+// Add info fields to info element
 billInfo1.addInfoRow ("LineProductBarCode", "LineProductBarCode");
 billInfo1.addInfoRow ("LineQuantity", "LineQuantity");
 billInfo1.addInfoRow ("LinePrice", "LinePrice");
-bill1.addInfo (billInfo1);
 
-billInfo billInfo2 = new billInfo ();
+bill1.addInfo (billInfo1); // Append info element under bill
+
+billInfo billInfo2 = new billInfo (); // New info element which will be appended under bill
+
+// Add info fields to info element
 billInfo2.addInfoRow ("LineProductBarCode", "LineProductBarCode2");
 billInfo2.addInfoRow ("LineQuantity", "LineQuantity2");
 billInfo2.addInfoRow ("LinePrice", "LinePrice2");
-bill1.addInfo (billInfo2);
 
-this.appendBill (bill1);`
-bill bill1 = new bill ();
+bill1.addInfo (billInfo2); // Append info element under bill
 
-bill1.addMainRow ("DocDate", "DocDate1");
-bill1.addMainRow ("DocNo", "DocNo2");
-bill1.addMainRow ("DocPartnerName", "DocPartnerName3");
-bill1.addMainRow ("DocTypeAbbreviation", "DocTypeAbbreviation4");
-bill1.addMainRow ("DocCurrency", "DocCurrency5");
-
-billInfo billInfo1 = new billInfo ();
-billInfo1.addInfoRow ("LineProductBarCode", "LineProductBarCode");
-billInfo1.addInfoRow ("LineQuantity", "LineQuantity");
-billInfo1.addInfoRow ("LinePrice", "LinePrice");
-bill1.addInfo (billInfo1);
-
-billInfo billInfo2 = new billInfo ();
-billInfo2.addInfoRow ("LineProductBarCode", "LineProductBarCode2");
-billInfo2.addInfoRow ("LineQuantity", "LineQuantity2");
-billInfo2.addInfoRow ("LinePrice", "LinePrice2");
-bill1.addInfo (billInfo2);
-
-this.appendBill (bill1);
+this.appendBill (bill1); // Append bill under final XML
 ```
