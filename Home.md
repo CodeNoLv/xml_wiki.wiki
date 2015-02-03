@@ -32,7 +32,9 @@ public class process_class_name : finalDocument
 	}
 }
 ```
+Go to "Document types" to see how "Process" class name is beeing created. Every "Process" class inherit finalDocument abstract class. Application will run every "Process" classes method "run()" and give list of FileInfo for every file which have to be processed.
 
+**Every process class template:**
 ```C#
 bill bill1 = new bill ();
 
