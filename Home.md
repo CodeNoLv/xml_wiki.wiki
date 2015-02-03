@@ -65,3 +65,4 @@ bill1.addInfo (billInfo2); // Append info element under bill
 
 this.appendBill (bill1); // Append bill under final XML
 ```
+Check [Final XML fields](https://github.com/CodeNoLv/xml_wiki/wiki#final-xml-fields) to understand information which have to be inserted in main and info fields.
